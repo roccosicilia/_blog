@@ -1,15 +1,14 @@
 ---
 layout:     post
 title:      "Air-gapped Data Exfiltration: keyboard leb (prima parte)"
-date:       2023-09-21 17:30:00 +0200
-categories: [hacking, ita]
+date:       2023-09-21 09:00:00 +0200
+categories: [hacking]
 image:
 ---
+
 Tutto parte da [questa fantastica lettura](https://arxiv.org/pdf/1907.05851.pdf). L'ipotesi di laboratorio è che sia possibile utilizzare i led di una tastiera USB per trasmettere dati ad un sistema ricevente operando così da canale per un'azione di data exfiltration. E' uno di quei temi che ti capita di leggere ma che raramente si ha occasione di mettere in pratica, da qui la volontà di studiare e provare la tecnica in laboratorio.
 
-https://youtu.be/NI5WjDpKkbg
-
-Video DEMO
+{% include youtube.html id="NI5WjDpKkbg" title="video" %}
 
 ## Contesto
 
@@ -50,9 +49,7 @@ Ipoteticamente abbiamo quindi tre LED pilotabili, possiamo quindi trasmettere, a
 
 Faccio un esempio: se devo trasmettere la sequenza 11 - 10 - 01 le "fasi" saranno qualcosa di simile:
 
-<img src="{{ '/assets/images-posts/image-1.png' | relative_url }}" alt="image 1" style="float: left; width: 100%; max-width: 100%; margin-right: 20px; margin-bottom: 10px; border-radius: 4px;" />
-
-sequenza luminosa
+<img src="{{ '/assets/images-posts/sequenza.webp' | relative_url }}" alt="demo" style="float: left; width: 100%; max-width: 100%; margin-right: 20px; margin-bottom: 10px; border-radius: 4px;" />
 
 - In t1 i LED partono da una situazione di "riposo" anche se a livello di script lo status dei LED prima della trasmissione non deve essere necessariamente questo
 - In t2 i LED L1 e L2 vengono accesi in corrispondenza del valore "11", viene acceso anche L3 per segnalare che il dato visualizzato è quello da campionare
@@ -65,10 +62,6 @@ La trasmissione procede quindi 2 bit alla volta fino al termine della sequenza b
 
 Ora che abbiamo un metodo di trasmissione capace di spedire dati in binario possiamo valutare che tipo di informazioni mandare. Come vedremo meglio nel secondo articolo di questa serie, la precisione della lettura dei dati campionati dipende dalla velocità con cui i LED cambiano di stato: eseguire cambiamenti troppo rapidi potrebbe rendere difficile la lettura del video. Quindi abbiamo un trasmissione che andrà rallentata rispetto al potenziale tecnico e un canale a 2 bit, di conseguenza dobbiamo valutare una trasmissione nell'ordine delle centinaia di bit per restare nei 60 secondi.
 
-<img src="{{ '/assets/images-posts/image-2.png' | relative_url }}" alt="image 2" style="float: left; width: 100%; max-width: 100%; margin-right: 20px; margin-bottom: 10px; border-radius: 4px;" />
-
-Anteprima del codice per la trasmissione
-
 Lo script, che a livello di lavoratorio vediamo nel formato .ps1 ma che può facilmente essere confertito in una sequenza di comandi per una Rubber Ducky, deve quindi compiere tre azioni:
 
 - eseguire un comando che generi un output (es: leggere un file o eseguire un comando in CLI)
@@ -78,5 +71,3 @@ Lo script, che a livello di lavoratorio vediamo nel formato .ps1 ma che può fac
 Praticamente abbiamo una lettura, una conversione e due cicli. Qui una versione funzionante dello script: <https://github.com/roccosicilia/my-papers/blob/main/paper-AirGapped/rubber.ps1>
 
 Nota tecnica: lo script introduce un ritardo nelle azioni di gestione del clock utilizzando il cambio di stato del LED relativo allo ScrollLock, questo ritardo dovrà essere gestiti in funzione della qualità della camera che registrerà la seguenza (argomento della seconda parte).
-
-Per la trasmissione dei dati è tutto. Sulla mia pagina Patreon sono archiviate le live durante le qualinabbiamo discusso ed implementato quento raccontato: [https://www.patreon.com/roccosicilia](https://www.patreon.com/roccosicilia/posts?filters%5Btag%5D=air+gapped). Tra qualche giorno pubblicherò l'articolo in merito all'azione di ricezione e decodifica delle informazioni.
