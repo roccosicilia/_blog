@@ -1,0 +1,15 @@
+
+Cosa sanno fare le AI in Cyber Defense?
+
+ - Contesto attuale:
+    - Detection rules (firme, regole statiche)
+    - Machine Learning (anomaly detection, classificazione)
+    - Problema: troppi alert, pochi analisti, alert fatigue
+
+ - Possibilità:
+    - LLM come strumento sostitutivo?
+    - LLM come strumento aggiuntivo?
+    - LLM come supporto ai task di analisi?
+
+ - Valutazioni e ricerca:
+    - 
