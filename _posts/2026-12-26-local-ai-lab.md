@@ -12,7 +12,7 @@ Ho deciso di lavorare su due principali temi:
 - Red Teaming assistito
 - Threat Hunting e Threat Intelligence
 
-Con il lab, i cui dettagli sono pubblici e li trovate nella [repo lost-in-the-log](https://github.com/roccosicilia/lostinthelog), sono partito dalle esigenze di analisi e Threat Intelligence con l'idea di costruire un po' di KB su TTPs analizzate e produrre un po' di IoC e **use case** utili alla detection. Dopo mi dericherò alla parte Red Team. Ovviamente pubblicare info di CTI farà parte del progetto mentre credo che buona parte di quello che elaborerò in ambito offensivo resterà in una repo privata, almeno per ora.
+Con il lab, i cui dettagli sono pubblici e li trovate nella [repo lost-in-the-log](https://github.com/roccosicilia/lostinthelog), sono partito dalle esigenze di analisi e Threat Intelligence con l'idea di costruire un po' di KB su TTPs analizzate e produrre un po' di IoC e **use case** utili alla detection. Dopo mi dedicherò alla parte Red Team. Ovviamente pubblicare info di CTI farà parte del progetto mentre credo che buona parte di quello che elaborerò in ambito offensivo resterà in una repo privata, almeno per ora.
 
 > Se trovi interessanti i miei contenuti e vuoi supportare il mio progetto di divulgazione iscriviti alla mia [newsletter](https://roccosicilia.substack.com) sostienimi con una donazione.
 
