@@ -16,8 +16,8 @@ Con il lab, i cui dettagli sono pubblici e li trovate nella [repo lost-in-the-lo
 
 > Se trovi interessanti i miei contenuti e vuoi supportare il mio progetto di divulgazione iscriviti alla mia [newsletter](https://roccosicilia.substack.com) sostienimi con una donazione.
 
-Lavorare direttamente con una AI locale è un buon modo per affrontare lo strumento sul piano tecnico e capirne alcuni dei meccanismi di funzionamento che ovviamente restano ben nascosti se ci si limita all'utilizzo del modelli online. I test mi sono utili anche per pubblicare qualche benchmark e verificare alcuni fenomeni interessanti che hanno impatto sulla sicurezza stessa dei modelli. Ovviamente è anche un modo per verificare quanto i modelli sono attaccabili, soprattutto in contesti dove si usano agenti che interagiscono con altri sistemi.
+Lavorare direttamente con una AI locale è un buon modo per affrontare lo strumento sul piano tecnico e capirne alcuni dei meccanismi di funzionamento che ovviamente restano ben nascosti se ci si limita all'utilizzo del modelli online. I test mi sono utili anche per pubblicare qualche benchmark e verificare alcuni fenomeni interessanti che hanno impatto sulla sicurezza stessa dei modelli. È anche un modo per verificare quanto i modelli sono attaccabili, soprattutto in contesti dove si usano agenti che interagiscono con altri sistemi.
 
-Va considerato anche il rovescio della medagia: le risposte sono molto più lente dei modelli online ma si può sempre contare sul fatto che potenzialmente il sistema può essere configurato per lavorare senza sosta su una pipeline di task.
+Va considerato anche il rovescio della medaglia: le risposte sono molto più lente dei modelli online ma si può sempre contare sul fatto che potenzialmente il sistema può essere configurato per lavorare senza sosta su una pipeline di task.
 
 UPDATE: ho fatto un paio di esperimetni con Dolphin3 per trasformare una p-o-c in un exploit e i risultati sono molto interessanti.
